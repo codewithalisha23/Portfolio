@@ -7,7 +7,6 @@ const Hero = () => {
   return (
     <section className="hero" id="home">
       
-      {/* Left Side: Content */}
       <div className="hero-left">
         <span className="hero-tag">👋 Welcome To My Portfolio</span>
         <h3>Hello, I'm</h3>

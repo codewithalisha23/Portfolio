@@ -17,8 +17,6 @@ body{
     overflow-x:hidden;
 }
 
-/*================ NAVBAR ================*/
-
 .navbar{
     position:fixed;
     top:0;
@@ -104,8 +102,6 @@ body{
     cursor:pointer;
 }
 
-/*================ Dummy Sections ================*/
-
 .dummy{
     min-height:100vh;
     display:flex;
@@ -113,8 +109,6 @@ body{
     align-items:center;
     font-size:45px;
 }
-
-/*================ Responsive ================*/
 
 @media(max-width:900px){
 
@@ -415,16 +409,16 @@ width:220px;
   justify-content: center;
 }
 
-.skill-item:nth-child(1) .skill-icon-wrapper { color: #e34c26; } /* HTML orange */
-.skill-item:nth-child(2) .skill-icon-wrapper { color: #264de4; } /* CSS blue */
-.skill-item:nth-child(3) .skill-icon-wrapper { color: #f0db4f; } /* JS yellow */
-.skill-item:nth-child(4) .skill-icon-wrapper { color: #61dbfb; } /* React cyan */
-.skill-item:nth-child(5) .skill-icon-wrapper { color: #563d7c; } /* Bootstrap purple */
-.skill-item:nth-child(6) .skill-icon-wrapper { color: #38bdf8; } /* Tailwind blue */
-.skill-item:nth-child(7) .skill-icon-wrapper { color: #bd34fe; } /* Vite purple */
-.skill-item:nth-child(8) .skill-icon-wrapper { color: #f1502f; } /* Git red-orange */
-.skill-item:nth-child(9) .skill-icon-wrapper { color: #ffffff; } /* GitHub white */
-.skill-item:nth-child(10) .skill-icon-wrapper { color: #007acc; } /* VS Code blue */
+.skill-item:nth-child(1) .skill-icon-wrapper { color: #e34c26; }
+.skill-item:nth-child(2) .skill-icon-wrapper { color: #264de4; }
+.skill-item:nth-child(3) .skill-icon-wrapper { color: #f0db4f; }
+.skill-item:nth-child(4) .skill-icon-wrapper { color: #61dbfb; }
+.skill-item:nth-child(5) .skill-icon-wrapper { color: #563d7c; }
+.skill-item:nth-child(6) .skill-icon-wrapper { color: #38bdf8; }
+.skill-item:nth-child(7) .skill-icon-wrapper { color: #bd34fe; }
+.skill-item:nth-child(8) .skill-icon-wrapper { color: #f1502f; }
+.skill-item:nth-child(9) .skill-icon-wrapper { color: #ffffff; }
+.skill-item:nth-child(10) .skill-icon-wrapper { color: #007acc; }
 
 .skill-name {
   font-size: 1rem;
@@ -662,7 +656,7 @@ width:220px;
 
 .project-buttons {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* Exactly 2 columns banayega */
+    grid-template-columns: repeat(2, 1fr);
     gap: 12px;
 }
 
@@ -674,7 +668,7 @@ width:220px;
     border-radius: 30px;
     display: flex;
     align-items: center;
-    justify-content: center; /* Text/Icons ko center karne ke liye */
+    justify-content: center; 
     gap: 8px;
     transition: .3s;
     font-weight: 600;

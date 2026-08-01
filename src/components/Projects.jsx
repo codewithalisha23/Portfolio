@@ -77,7 +77,6 @@ const Projects = () => {
               </div>
 
               <div className="project-buttons">
-                {/* Upar ke 2 Buttons */}
                 <a href={item.github} target="_blank" rel="noreferrer">
                   <FaGithub /> GitHub
                 </a>
@@ -86,7 +85,6 @@ const Projects = () => {
                   <FaExternalLinkAlt /> Live Demo
                 </a>
 
-                {/* Niche ke 2 Extra Buttons (Sirf wahi card me dikhenge jahan links mojood honge) */}
                 {item.github2 && (
                   <a href={item.github2} target="_blank" rel="noreferrer">
                     <FaGithub /> GitHub 2

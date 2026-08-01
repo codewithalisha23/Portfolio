@@ -51,50 +51,7 @@ const Skills = () => {
   );
 };
 
-export default Skills;// import React from "react";
-// import {
-//   FaHtml5,
-//   FaCss3Alt,
-//   FaJs,
-//   FaReact,
-//   FaBootstrap,
-//   FaGitAlt,
-//   FaGithub,
-// } from "react-icons/fa";
-
-// import {
-//   SiTailwindcss,
-//   SiVite,
-// } from "react-icons/si";
-// import { TbBrandVisualStudio } from "react-icons/tb";
-
-// const skills = [
-//   {
-//     icon: <FaHtml5 />,
-//     name: "HTML5",
-//     percent: "95%",
-//   },
-//   {
-//     icon: <FaCss3Alt />,
-//     name: "CSS3",
-//     percent: "92%",
-//   },
-//   {
-//     icon: <FaJs />,
-//     name: "JavaScript",
-//     percent: "88%",
-//   },
-//   {
-//     icon: <FaReact />,
-//     name: "React JS",
-//     percent: "85%",
-//   },
-//   {
-//     icon: <FaBootstrap />,
-//     name: "Bootstrap",
-//     percent: "90%",
-//   },
-//   {
+export default Skills;//   {
 //     icon: <SiTailwindcss />,
 //     name: "Tailwind",
 //     percent: "82%",
